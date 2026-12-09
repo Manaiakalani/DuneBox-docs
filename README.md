@@ -1,6 +1,7 @@
-# 🏜️ DuneBox Build Guide
-
-> *Everything you need to build an epic AR sandbox from scratch.*
+<div align="center">
+  <h1>🏜️ DuneBox Build Guide</h1>
+  <p><strong><em>Everything you need to build an epic AR sandbox from scratch.</em></strong></p>
+</div>
 
 This repo contains the complete build guide for DuneBox: a home-built augmented reality sandbox that projects topographic maps, GPU-accelerated water simulation, and interactive creatures onto real sand.
 
