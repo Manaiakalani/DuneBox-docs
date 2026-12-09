@@ -2,6 +2,7 @@
   <img src="docs/assets/logo.svg" alt="DuneBox Build Guide logo" width="96" />
   <h1>🏜️ DuneBox Build Guide</h1>
   <p><strong><em>Everything you need to build an epic AR sandbox from scratch.</em></strong></p>
+  <img src="docs/assets/hero.png" alt="DuneBox Build Guide screenshot" width="800" />
 </div>
 
 This repo contains the complete build guide for DuneBox: a home-built augmented reality sandbox that projects topographic maps, GPU-accelerated water simulation, and interactive creatures onto real sand.
