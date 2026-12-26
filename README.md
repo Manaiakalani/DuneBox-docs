@@ -2,12 +2,28 @@
   <img src="docs/assets/logo.svg" alt="DuneBox Build Guide logo" width="96" />
   <h1>🏜️ DuneBox Build Guide</h1>
   <p><strong><em>Everything you need to build an epic AR sandbox from scratch.</em></strong></p>
+  <p>
+    <a href="https://github.com/Manaiakalani/DuneBox-docs/actions/workflows/docs.yml"><img src="https://github.com/Manaiakalani/DuneBox-docs/actions/workflows/docs.yml/badge.svg" alt="Docs site workflow" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey" alt="License: CC BY-SA 4.0" /></a>
+    <a href="https://manaiakalani.github.io/DuneBox-docs/"><img src="https://img.shields.io/badge/docs-live%20site-blue" alt="Live docs site" /></a>
+  </p>
   <img src="docs/assets/hero.png" alt="DuneBox Build Guide screenshot" width="800" />
 </div>
+
+**DuneBox Build Guide** is the complete, start-to-finish guide for building a DIY augmented reality sandbox (AR sandbox) at home, in a classroom, or for a museum kiosk: pick the hardware, build the plywood sandbox, set up the Kinect and projector, calibrate the depth camera, and run both DuneBox apps.
 
 This repo contains the complete build guide for DuneBox: a home-built augmented reality sandbox that projects topographic maps, GPU-accelerated water simulation, and interactive creatures onto real sand.
 
 **Read it as a site:** <https://manaiakalani.github.io/DuneBox-docs/>, or preview locally with `pip install -r requirements-docs.txt` then `mkdocs serve`.
+
+## What you get
+
+- **Hardware and budget**: Kinect / depth-sensor comparison, PC specs, and a realistic shopping list
+- **Build plans**: plywood sandbox dimensions (4:3 is required), frame, and camera/projector mounts
+- **Two apps, one box**: step-by-step setup for DuneBox (C++ / OpenFrameworks) and DuneBox-sandcam (Python / pygame), including a pre-built Windows release
+- **Calibration**: align the Kinect and projector so contours land on the sand
+- **Going further**: GPU shallow-water simulation, custom themes and creatures, ArUco marker triggers, tablet dashboard, classroom lessons, and kiosk/button automation
+- **Troubleshooting**: fixes for the most common hardware and software problems
 
 ## DuneBox Repos
 
@@ -101,6 +117,16 @@ $env:GH_TOKEN = "ghp_your_token_here"
 | Projector | n/a | $0 |
 | Lenovo M720Q + Quadro P620 | n/a | $0 |
 | n/a | Sand + box + frame + cables | **$220-365** |
+
+## Tech stack
+
+- **Site**: [MkDocs](https://www.mkdocs.org/) + [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) (search, dark palette, instant navigation), deployed to GitHub Pages by `.github/workflows/docs.yml`
+- **Content**: Markdown guides in `guides/`, Excalidraw diagrams in `guides/diagrams/`, custom CSS in `guides/assets/extra.css`
+- **Installer scripts**: PowerShell (`scripts/setup-windows.ps1`, `scripts/bootstrap.ps1`), linted with PSScriptAnalyzer in `.github/workflows/lint.yml`
+
+## Contributing
+
+Corrections, new guides, and hardware reports are welcome: open an issue or a pull request against `main`. To preview locally, install the requirements and run `mkdocs serve`; CI builds with `mkdocs build --strict` and lints the PowerShell scripts.
 
 ## License
 

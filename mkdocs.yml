@@ -1,6 +1,10 @@
-site_name: DuneBox
-site_description: Build guide for DuneBox, a home-built augmented reality sandbox.
+site_name: DuneBox Build Guide
+site_description: >-
+  Build guide for DuneBox, a DIY augmented reality sandbox: hardware, plywood
+  sandbox plans, Kinect and projector calibration, GPU water simulation, and
+  classroom or kiosk setups.
 site_url: https://manaiakalani.github.io/DuneBox-docs/
+site_author: Maximilian Stein
 repo_url: https://github.com/Manaiakalani/DuneBox-docs
 repo_name: Manaiakalani/DuneBox-docs
 edit_uri: edit/main/guides/
@@ -9,6 +13,9 @@ copyright: Documentation licensed under CC BY-SA 4.0
 
 theme:
   name: material
+  language: en
+  favicon: assets/favicon.svg
+  custom_dir: overrides
   palette:
     scheme: slate
     primary: custom
@@ -63,3 +70,9 @@ nav:
       - Classroom: 11-classroom.md
       - Kiosk and buttons: 12-kiosk-and-buttons.md
   - Credits: credits.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/Manaiakalani/DuneBox-docs
+      name: DuneBox-docs on GitHub
