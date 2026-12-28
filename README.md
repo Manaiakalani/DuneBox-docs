@@ -14,7 +14,7 @@
 
 This repo contains the complete build guide for DuneBox: a home-built augmented reality sandbox that projects topographic maps, GPU-accelerated water simulation, and interactive creatures onto real sand.
 
-**Read it as a site:** <https://manaiakalani.github.io/DuneBox-docs/>, or preview locally with `pip install -r requirements-docs.txt` then `mkdocs serve`.
+**Read it as a site:** <https://manaiakalani.github.io/DuneBox-docs/>, or preview locally with `pip install -r requirements-docs.txt` then `mkdocs serve`. For AI tools, see the [llms.txt](guides/llms.txt) index of the guides, served at <https://manaiakalani.github.io/DuneBox-docs/llms.txt>.
 
 ## What you get
 

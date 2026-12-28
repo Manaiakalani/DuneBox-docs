@@ -1,0 +1,33 @@
+# DuneBox Build Guide
+
+> Build guide for DuneBox, a DIY augmented reality sandbox: hardware, plywood sandbox plans, Kinect and projector calibration, GPU water simulation, and classroom or kiosk setups.
+
+DuneBox is a home-built augmented reality sandbox. A depth camera reads the shape of real sand, and a projector paints it back as a live topographic map with contour lines, flowing water and creatures that react to the terrain. It ships as two apps that run on the same PC: DuneBox (C++, built on Magic-Sand and openFrameworks) and sandcam (Python, built with pygame). The guides are Markdown files in the `guides/` directory, published with MkDocs at https://manaiakalani.github.io/DuneBox-docs/.
+
+## Overview
+
+- [DuneBox](https://manaiakalani.github.io/DuneBox-docs/): overview of the sandbox, the two apps, the web dashboard, the Windows quick start, and typical cost
+- [README](https://github.com/Manaiakalani/DuneBox-docs/blob/main/README.md): repository overview, related DuneBox repos, Windows bootstrap installer, and guide index
+
+## Getting started
+
+- [Hardware](https://manaiakalani.github.io/DuneBox-docs/01-hardware/): depth camera options, projector, computer requirements, and cables and adapters
+- [Building the sandbox](https://manaiakalani.github.io/DuneBox-docs/02-build-sandbox/): bill of materials, sandbox box construction, support frame, and Kinect and projector mounts
+- [Software setup: DuneBox (C++)](https://manaiakalani.github.io/DuneBox-docs/03-setup-dunebox/): pre-built release or building from source with OpenFrameworks, first run, and keyboard controls
+- [Software setup: sandcam (Python)](https://manaiakalani.github.io/DuneBox-docs/04-setup-sandcam/): Python install, running sandcam, multi-display setup, keyboard controls, and sensor configuration
+- [Calibration](https://manaiakalani.github.io/DuneBox-docs/05-calibration/): aligning the projector and Kinect for DuneBox (C++) and sandcam, plus a physical alignment checklist
+- [Run it from a tablet](https://manaiakalani.github.io/DuneBox-docs/10-tablet-dashboard/): the web dashboard served by sandcam, Wi-Fi access, voice commands, and the PIN
+- [Troubleshooting](https://manaiakalani.github.io/DuneBox-docs/06-troubleshooting/): common hardware and software problems and their fixes
+
+## Going further
+
+- [Water simulation](https://manaiakalani.github.io/DuneBox-docs/07-water-simulation/): how the GPU shallow-water simulation works, tuning parameters, erosion, and lava simulation
+- [Themes and creatures](https://manaiakalani.github.io/DuneBox-docs/08-customization/): color themes, dinosaur mode, volcanoes, game modes, ArUco markers, and adding custom creatures
+- [Depth sensors](https://manaiakalani.github.io/DuneBox-docs/09-kinect-upgrades/): comparison and setup for Kinect v1, Kinect v2, Azure Kinect DK, Orbbec Femto Bolt, and Intel RealSense
+- [Classroom](https://manaiakalani.github.io/DuneBox-docs/11-classroom/): running lessons, teams and points, language options, and writing your own lesson files
+- [Kiosk and buttons](https://manaiakalani.github.io/DuneBox-docs/12-kiosk-and-buttons/): autostart, opening hours, projector power, and physical keypad or Arduino buttons
+
+## Optional
+
+- [Credits](https://manaiakalani.github.io/DuneBox-docs/credits/): SARndbox, Magic-Sand, and the other projects DuneBox builds on
+- [Markdown source of the guides](https://github.com/Manaiakalani/DuneBox-docs/tree/main/guides): the Markdown files behind each page
